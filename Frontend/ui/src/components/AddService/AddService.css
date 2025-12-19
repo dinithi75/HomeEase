@@ -1,0 +1,158 @@
+/* Main container background */
+.add-service-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #2c3e50; 
+  background-image: url('/images/allservice.png'); 
+  background-size: cover; 
+  background-position: inherit; 
+  background-repeat: no-repeat; 
+  background-attachment: inherit; 
+  animation: fadeIn 1s ease-in-out;
+  position: relative; 
+}
+
+/* Semi-transparent overlay for better text readability */
+.add-service-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent dark overlay */
+  z-index: 1;
+}
+
+/* Ensure the add-service-form is above the overlay */
+.add-service-form {
+  background-color: #f4f4f4;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  position: relative;
+  z-index: 2; /* Above the overlay */
+}
+
+.add-service-form h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.add-service-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #000;
+  text-align: left;
+}
+
+.add-service-form input[type="text"],
+.add-service-form input[type="number"],
+.add-service-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: none;
+  background-color: white;
+  border-radius: 4px;
+}
+
+.add-service-form input[type="file"] {
+  margin-bottom: 1rem;
+}
+
+.add-service-form .form-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.add-service-form .submit-button {
+  flex: 1;
+  height: 40px;
+  padding: 0.8rem;
+  background-color: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.add-service-form .submit-button:hover {
+  background-color: #162635;
+}
+
+.add-service-form .submit-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.add-service-form .cancel-button {
+  flex: 1;
+  height: 40px;
+  padding: 0.8rem;
+  background-color: #ccc;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.add-service-form .cancel-button:hover {
+  background-color: red;
+  color: #fff;
+}
+
+/* Error message styling */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Alert Box Styles */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50; /* Green for success */
+  padding: 15px 25px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  animation: fadeIn 0.5s ease-in-out;
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.alert-box.error {
+  background-color: #f44336; /* Red for error */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%);
+  }
+}

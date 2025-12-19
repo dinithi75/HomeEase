@@ -1,0 +1,144 @@
+.edit-profile-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.edit-profile-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #4a4a4a;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.form-group label .required {
+  color: red;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #333;
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.edit-update-btn,
+.edit-cancel-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 120px; /* Uniform width */
+  height: 40px; /* Uniform height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.edit-update-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.edit-update-btn:hover {
+  background-color: #2563eb;
+}
+
+.edit-cancel-btn {
+  background-color: #f0f0f0;
+  color: #4a4a4a;
+}
+
+.edit-cancel-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.success-message {
+  color: green;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Alert box styles from ScheduleForm.css */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50;
+  padding: 15px 25px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.alert-box.error {
+  background-color: #f44336;
+}
+
+.alert-box.warning {
+  background-color: #ff9800;
+}
+
+/* Accessibility improvements */
+input:focus,
+button:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

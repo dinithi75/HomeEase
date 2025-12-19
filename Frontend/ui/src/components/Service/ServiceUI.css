@@ -1,0 +1,24 @@
+.services-container {
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    overflow-y: scroll !important; /* Enable vertical scrolling */
+    overflow-x: auto !important; /* Enable horizontal scrolling */
+    max-height: 80vh !important; /* Set a maximum height relative to the viewport */
+    height: 80vh; /* Optional: Set a fixed height to ensure consistency */
+}
+  .services-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+  }
+  
+  .cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-height: 70vh !important; /* Set a maximum height relative to the viewport */
+    overflow-y: auto; /* Enable vertical scrolling */
+   }
+  

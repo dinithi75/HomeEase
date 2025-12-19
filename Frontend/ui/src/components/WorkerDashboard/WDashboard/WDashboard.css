@@ -1,0 +1,12 @@
+.worker-container {
+    display: flex;
+    min-height: calc(100vh - 60px - 60px);
+    background: linear-gradient(180deg, #2c3e50 0%, #0098BA 100%) !important;
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+.worker-content {
+    flex-grow: 1;
+    padding: 20px;
+  }
+  

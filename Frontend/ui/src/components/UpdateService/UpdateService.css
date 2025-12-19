@@ -1,0 +1,122 @@
+.edit-service-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.edit-service-form {
+  background-color: #f4f4f4;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+.edit-service-form h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.edit-service-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.edit-service-form input[type="text"],
+.edit-service-form input[type="number"],
+.edit-service-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: none;
+  background-color: white;
+  border-radius: 4px;
+}
+
+.edit-service-form input[type="file"] {
+  margin-bottom: 1rem;
+}
+
+.edit-service-form .form-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.edit-service-form .submit-button {
+  flex: 1;
+  padding: 0.8rem;
+  height: 40px;
+  background-color: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.edit-service-form .submit-button:hover {
+  background-color: #162635;
+}
+
+.edit-service-form .cancel-button {
+  flex: 1;
+  padding: 0.8rem;
+  height: 40px;
+  background-color: #ccc;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.edit-service-form .cancel-button:hover {
+  background-color: red;
+  color: #fff;
+}
+
+/* Alert Box Styles */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50; /* Green for success */
+  padding: 15px 25px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  animation: fadeIn 0.5s ease-in-out;
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.alert-box.error {
+  background-color: #f44336; /* Red for error */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%);
+  }
+}

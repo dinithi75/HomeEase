@@ -1,0 +1,194 @@
+/* Main container background */
+.insert-customer-container {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #2c3e50; /* Fallback color */
+  background-image: url('/images/allinone.png');
+  background-size: cover; 
+  background-position: inherit; 
+  background-repeat: no-repeat; 
+  background-attachment:inherit; 
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  animation: fadeIn 1s ease-in-out;
+  position: relative;
+}
+
+/* Optional: Add a semi-transparent overlay for better text readability */
+.insert-customer-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+/* Ensure the form-container is above the overlay */
+.form-container {
+  position: relative;
+  z-index: 2;
+  background-color: #ffffff;
+  padding: 40px;
+  width: 750px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.form-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Form layout */
+.form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Two-column layout for paired inputs */
+.form-row {
+  display: flex;
+  gap: 4%;
+  margin-bottom: 0%;
+}
+
+/* Individual form group styling */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Within form-row, make form-group take half the width */
+.form-row .form-group {
+  width: 48%;
+}
+
+/* Style all inputs */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333333;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+/* Full width for address */
+.form-group input[name="address"] {
+  width: 100%;
+}
+
+/* Label styling */
+.form-group label {
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+/* Error message for individual fields */
+.form-group .error-text {
+  color: #dc3545;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* General error message */
+.error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Submit button */
+.form-container button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-container button[type="submit"]:hover {
+  background-color: #0098ba;
+}
+
+.form-container button[type="submit"]:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Sign-in redirect */
+.signup-redirect {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555555;
+}
+
+.signup-redirect a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-redirect a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Alert Box Styles */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50; /* Green for success */
+  padding: 15px 25px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  animation: fadeIn 0.5s ease-in-out;
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.alert-box.error {
+  background-color: #f44336; /* Red for error */
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%);
+  }
+}

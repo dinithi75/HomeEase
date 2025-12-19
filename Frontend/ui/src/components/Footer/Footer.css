@@ -1,0 +1,67 @@
+.footer {
+  color: #2c3e50 !important;
+  background: linear-gradient(180deg, #2c3e50 0%, #0098ba 200%) !important;
+  color: #ffffff !important;
+  padding: 40px 0;
+  text-align: center;
+  font-family: 'Cambria, Cochin, Georgia, Times, Times New Roman, serif';
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.footer h5 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  border-top: 1px solid #ffffff33;
+  padding-top: 10px;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .footer .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-column {
+    margin-bottom: 20px;
+  }
+}
+.logo-img2 {
+  height: 100px;
+  width: 180px;
+}

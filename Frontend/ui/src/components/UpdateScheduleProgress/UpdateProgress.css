@@ -1,0 +1,156 @@
+/* Main container background */
+.update-container {
+    padding: 20px;
+    background-color: #2c3e50; 
+    background-image: url('/images/workers.png'); 
+    background-size: cover; 
+    background-position: inherit; 
+    background-repeat: no-repeat; 
+    background-attachment:inherit; 
+    font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    animation: fadeIn 1s ease-in-out;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: visible; 
+    position: relative; 
+}
+
+/* Semi-transparent overlay for better text readability */
+.update-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent dark overlay */
+    z-index: 1;
+}
+
+/* Ensure the update-progress-container is above the overlay */
+.update-progress-container {
+    max-width: 500px;
+    margin: 30px auto;
+    background: linear-gradient(135deg, #0098BA 0%, #005E73 100%) !important;
+    font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 2; /* Above the overlay */
+    overflow: hidden;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.update-progress-card {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    width: auto;
+    text-align: left;
+}
+
+.update-progress-title {
+    text-align: center;
+    font-size: 28px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.update-progress-content {
+    background: #ffffff !important;
+    padding: 15px;
+    border-radius: 8px;
+    flex-direction: column;
+    gap: 10px;
+}
+
+p {
+    margin: 10px 0;
+}
+
+.dropdown {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.duration-inputs {
+    margin: 10px 0;
+}
+
+.duration-fields {
+    display: flex;
+    gap: 10px;
+}
+
+.duration-input {
+    width: 100px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.update-progress-button {
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.update-progress-button:hover {
+    background-color: #0098ba;
+}
+
+.cancel-button {
+    width: 100%;
+    background-color: #dc3545;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.cancel-button:hover {
+    background-color: #c82333;
+}
+
+.error-message {
+    color: #dc3545;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Alert Box Styling (Top-center for success/error messages) */
+.alert-box {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #4caf50; /* Green for success */
+    padding: 15px 25px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    animation: fadeIn 0.5s ease-in-out;
+    z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.alert-box.error {
+    background-color: #f44336; /* Red for error */
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}

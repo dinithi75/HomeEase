@@ -1,0 +1,201 @@
+.customersidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #2C3E50 0%, #1A2634 100%) !important;
+  color: #ffffff !important;
+  padding: 20px;
+  height: auto;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.customersidebar::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.05) 10%, transparent 10%);
+  background-size: 15px 15px;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.customersidebar ul {
+  list-style: none;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+}
+
+
+.customersidebar ul li {
+  margin: 12px 0;
+}
+
+.customersidebar a {
+  text-decoration: none !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.customersidebar a:hover {
+  background: linear-gradient(180deg, #2C3E50 0%, #0098BA 100%) !important;
+  transform: translateX(5px);
+  box-shadow: 0 4px 10px rgba(0, 152, 186, 0.3);
+}
+
+.customersidebar .active {
+  background: #0098BA !important;
+  border-radius: 8px;
+  font-weight: 600;
+  transform: translateX(5px);
+}
+
+/* Icon Styling */
+.sidebar-icon {
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+.sidebar a:hover .sidebar-icon {
+  transform: scale(1.2);
+}
+/* Logout Button Styling
+.logout-btn {
+  width: 100%;
+  margin-top: 100px;
+  padding: 8px;
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center; /* Align icon and text vertically */
+  /* justify-content: center; /* Center content */
+  /* gap: 10px; Space between icon and text */
+  /* transition: background-color 0.3s ease; */
+/* }
+
+.logout-btn:hover {
+  background-color: #c0392b;
+} */ 
+/* ... other styles remain unchanged ... */
+
+.logout-btn {
+  width: 100%;
+  margin-top: 100px;
+  padding: 8px;
+  background-color: #e74c3c;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.3s ease, transform 0.1s ease, opacity 0 Solicitor .3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 2; /* Ensure button is above pseudo-elements */
+}
+
+.logout-btn:hover:not(:disabled) {
+  background-color: #c0392b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logout-btn:active:not(:disabled) {
+  transform: scale(0.98);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.logout-btn:disabled {
+  background-color: #a1a1a1;
+  cursor: not-allowed;
+  opacity: 0.6;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Logout Alert Overlay */
+.logout-alert-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-color: rgba(0, 0, 0, 0.5) !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  z-index: 2000 !important;
+}
+
+/* Logout Alert Box */
+.logout-alert {
+  background-color: #ffffff !important;
+  padding: 20px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+  width: 100% !important;
+  max-width: 400px !important;
+  text-align: center !important;
+  animation: fadeIn 0.5s ease-in-out !important;
+}
+
+.logout-alert h3 {
+  color: #2c3e50;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.logout-alert p {
+  color: #555555;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.logout-alert .alert-close-button {
+  padding: 10px 20px;
+  background-color: #2c3e50;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-alert .alert-close-button:hover {
+  background-color: #0098ba;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

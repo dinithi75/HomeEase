@@ -1,0 +1,209 @@
+.cus-profile-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.cus-profile-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #2c3e50;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.cus-profile-details {
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cus-profile-details p {
+  font-weight: 600;
+  color: #4a4a4a; /* Darker gray for labels to match the image */
+  margin: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px; /* Consistent font size */
+  font-style: normal; /* Ensure no italic styling */
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cus-detail-value {
+  color: #333333; /* Slightly lighter gray for values to match the image */
+  font-weight: 400; /* Regular weight for values */
+  font-size: 16px; /* Consistent font size */
+  font-style: normal; /* Ensure no italic styling */
+}
+
+.cus-profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+  align-self: flex-end; /* Align to the right */
+  margin-bottom: 0; /* Remove bottom margin to stick to bottom */
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cus-profile-update-btn,
+.cus-profile-delete-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 120px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cus-profile-update-btn {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.cus-profile-update-btn:hover {
+  background-color: #2563eb;
+}
+
+.cus-profile-delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.cus-profile-delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.delete-confirm-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.delete-confirm-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.delete-confirm-content h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.delete-confirm-content p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+.delete-confirm-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  
+}
+
+.confirm-btn,
+.cancel-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.confirm-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.confirm-btn:hover {
+  background-color: #c0392b;
+}
+
+.cancel-btn {
+  background-color: #0098ba;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #007bb5;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Alert box styles from ScheduleForm.css */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50;
+  transform: translateX(-50%);
+  background-color: #4caf50;
+  padding: 15px 25px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.alert-box.error {
+  background-color: #f44336;
+}
+
+.alert-box.warning {
+  background-color: #ff9800;
+}
+
+/* Accessibility improvements */
+button:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

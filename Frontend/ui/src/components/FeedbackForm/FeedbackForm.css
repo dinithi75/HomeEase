@@ -1,0 +1,156 @@
+/* Scoped Styles for Feedback Page */
+.feedback-page {
+  font-family: 'Inter', Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: #2c3e50; 
+  background-image: url('/images/workers.png');
+  background-size: cover; 
+  background-position: inherit; 
+  background-repeat: no-repeat; 
+  background-attachment: inherit;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 1s ease-in-out;
+  min-height: 100vh; 
+  position: relative; 
+}
+
+/* Semi-transparent overlay for better text readability */
+.feedback-page::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); 
+  z-index: 1;
+}
+
+/* Feedback Container */
+.feedback-page .feedback-container {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #0098BA 0%, #005E73 100%) !important;
+  padding: 30px;
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  width: 100%;
+  max-width: 400px; /* Fixed width for the form */
+  text-align: center;
+  position: relative;
+  z-index: 2; /* Above the overlay */
+}
+
+/* Form Title */
+.feedback-page .feedback-container h2 {
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Form Group (Input + Label) */
+.feedback-page .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.feedback-page .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #ffffff; /* White text for contrast */
+  font-size: 14px;
+}
+
+.feedback-page .form-group input,
+.feedback-page .form-group select,
+.feedback-page .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc; /* Light grey border */
+  border-radius: 6px; /* Rounded corners */
+  font-size: 14px;
+  color: #333333; /* Dark grey text */
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.feedback-page .form-group input:focus,
+.feedback-page .form-group select:focus,
+.feedback-page .form-group textarea:focus {
+  border-color: #007bff; /* Blue border on focus */
+}
+
+.feedback-page .form-group textarea {
+  resize: vertical; /* Allow vertical resizing */
+  min-height: 100px; /* Minimum height */
+  width: 100%; /* Ensure textarea takes full width */
+  box-sizing: border-box; /* Include padding and border in the element's total width */
+}
+
+/* Rating Group */
+.feedback-page .rating-group {
+  display: flex;
+  align-items: left;  
+}
+
+.feedback-page .rating-group label {
+  margin-right: 10px; /* Space between label and dropdown */
+  margin-bottom: 0; /* Remove bottom margin to align with other labels */
+}
+
+.feedback-page .rating-group select {
+  flex: 1; /* Take up remaining space */
+}
+
+/* Submit Button */
+.feedback-page .submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2c3e50; 
+  border: none;
+  border-radius: 6px; 
+  color: #ffffff; 
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.feedback-page .submit-button:hover {
+  background-color: #0098BA; 
+}
+
+/* Alert Box Styles */
+.alert-box {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #4caf50; /* Green for success */
+  padding: 15px 25px;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  animation: fadeIn 0.5s ease-in-out;
+  z-index: 1000; /* Ensure it appears above other elements */
+}
+
+.alert-box.error {
+  background-color: #f44336; /* Red for error */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%);
+  }
+}

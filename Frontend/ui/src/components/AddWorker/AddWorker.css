@@ -1,0 +1,129 @@
+.add-worker-container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.add-worker-container h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #3a3a3a;
+    margin-bottom: 20px;
+}
+
+.add-worker-form-container {
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.add-worker-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-worker-form .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.add-worker-form label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.add-worker-form input,
+.add-worker-form textarea,
+.add-worker-form select {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.add-worker-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.add-worker-form .row {
+    display: flex;
+    gap: 15px;
+}
+
+.add-worker-form .col-md-6 {
+    flex: 1;
+}
+
+.add-worker-form button {
+    background-color: #3a3a3a;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.add-worker-form button:hover {
+    background-color: #292929;
+}
+
+.add-worker-form .error {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Alert Box Styling (Top-center for success/error messages) */
+.alert-box {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #4caf50;
+    padding: 15px 25px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    animation: fadeIn 0.5s ease-in-out;
+    z-index: 1000;
+}
+
+.alert-box.error {
+    background-color: #f44336;
+}
+
+.alert-box.warning {
+    background-color: #ff9800;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .add-worker-form .row {
+        flex-direction: column;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

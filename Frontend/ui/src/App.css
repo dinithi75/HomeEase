@@ -1,0 +1,10 @@
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure the container takes up at least the viewport height */
+  }
+  
+  .main-content {
+    flex: 1 0 auto; /* Grow to fill available space, but don't shrink below content size */
+    padding-bottom: 60px; /* Add padding to account for footer height (adjust based on your footer height) */
+  }
